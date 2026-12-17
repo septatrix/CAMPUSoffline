@@ -18,18 +18,18 @@ importers:
         specifier: ^3.5.47
         version: 3.5.47(typescript@5.9.2)
       vue-router:
-        specifier: ^5.6.1
-        version: 5.6.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2))
+        specifier: ^5.7.0
+        version: 5.7.0(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2))
     devDependencies:
       '@types/object.groupby':
         specifier: ^1.0.4
         version: 1.0.4
       glob:
-        specifier: ^15.0.0
-        version: 15.0.0
+        specifier: ^15.0.3
+        version: 15.0.3
       ky:
-        specifier: ^2.2.0
-        version: 2.2.0
+        specifier: ^2.3.0
+        version: 2.3.0
       object.groupby:
         specifier: ^1.0.3
         version: 1.0.3
@@ -37,8 +37,8 @@ importers:
         specifier: ^7.3.3
         version: 7.3.3
       p-map:
-        specifier: ^7.1.1
-        version: 7.1.1
+        specifier: ^7.1.2
+        version: 7.1.2
       p-reduce:
         specifier: ^3.0.0
         version: 3.0.0
@@ -2088,8 +2088,8 @@ packages:
     resolution: {integrity: sha512-OwXjVP2svY5EyLY75Vek96C8qK43gqrt4xsZ+qSILdnaEiJPXkd62mcfUSNx/TQErQRdu5uM5kF67sfONragKw==}
     engines: {node: 18 || 20 || >=22}
 
-  glob@15.0.0:
-    resolution: {integrity: sha512-tiRK5MxAsWTadBLU7T3r2hanLM785BdqH9cfQ9wSTQNU+yULR5gTNiHjB1jpp88qIbX1U+rdrCUXhNv9A2G91g==}
+  glob@15.0.3:
+    resolution: {integrity: sha512-jS0UFLp3y/7+mmgtCmiEx/MVMXZFkDZrXXBOKwRD12dDrFCH6LAu0m1Px+irJN2ZMkS6GDpl+SWNNbujFicajg==}
     engines: {node: 20 || >=22}
 
   global-directory@4.0.1:
@@ -2375,8 +2375,8 @@ packages:
   knitwork@1.3.0:
     resolution: {integrity: sha512-4LqMNoONzR43B1W0ek0fhXMsDNW/zxa1NdFAVMY+k28pgZLovR4G3PB5MrpTxCy1QaZCqNoiaKPr5w5qZHfSNw==}
 
-  ky@2.2.0:
-    resolution: {integrity: sha512-4+B63kyZt+Y8snQiUGydK1vgY9xYQJZEh9K/nIAIEts+gYJzy1EiAw3BbK8xpWRuWUpN70SNCMjqRGTm75xxIA==}
+  ky@2.3.0:
+    resolution: {integrity: sha512-xHHet508jUmMN2J7v50YZLirF6+exNSm9EfBWZ3mDyO3bEhV6c77AWKws51SX7VIElm8UHU5TvDZCQ3mTnScIw==}
     engines: {node: '>=22'}
 
   launch-editor@2.14.2:
@@ -2557,6 +2557,10 @@ packages:
     resolution: {integrity: sha512-MULkVLfKGYDFYejP07QOurDLLQpcjk7Fw+7jXS2R2czRQzR56yHRveU5NDJEOviH+hETZKSkIk5c+T23GjFUMg==}
     engines: {node: 18 || 20 || >=22}
 
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+    engines: {node: 20 || >=22}
+
   minimatch@11.0.5:
     resolution: {integrity: sha512-snPlVppFcYWfLLFQGhDxUyBcHNtMlWmn3jtj7pEaO+DP8pqL0IvAzXhMYmn1z9ASNtgmwLBdFxSf4tMUB0OTKA==}
     engines: {node: 20 || >=22}
@@ -2592,8 +2596,8 @@ packages:
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
-  muggle-string@1.0.5:
-    resolution: {integrity: sha512-p3QA1y3s9L+FVrdjgtzOtG84A0x8mM7Z/hEjY2VkOsLWyjgsGZmXHNbnAtLjMDX4uDg9oTeGHj8E+siSs9WIfA==}
+  muggle-string@1.0.6:
+    resolution: {integrity: sha512-kB/+YLCZXJP3ippQ1c3NG376og/Qz+pfojyYHKFQYf+2b43HJwGDy9tEY3HQfeAcrwqiuYg/Oe1ICQeNSviDTw==}
     engines: {node: '>=12'}
 
   my-bad@1.3.1:
@@ -2795,8 +2799,8 @@ packages:
     resolution: {integrity: sha512-wPrq66Llhl7/4AGC6I+cqxT07LhXvWL08LNXz1fENOw0Ap4sRZZ/gZpTTJ5jpurzzzfS2W/Ge9BY3LgLjCShcw==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  p-map@7.1.1:
-    resolution: {integrity: sha512-6Lh3jQPLthYujSrlw6ccWXBGZTkoTCz27Hd92g79LH/kjAbgoEu0t442cCCNbegPSJsA0lwDX8z0bcKtkpA32g==}
+  p-map@7.1.2:
+    resolution: {integrity: sha512-pwkZBFsy3HUZPeQjWLqYeSxW7tZS+3sCitdRIaEgnib19IJOsZIlNfsKr7yHr9pYpJQTbTkzboRLvngjgjv7ag==}
     engines: {node: '>=18'}
 
   p-reduce@3.0.0:
@@ -3687,10 +3691,10 @@ packages:
   vue-devtools-stub@0.1.0:
     resolution: {integrity: sha512-RutnB7X8c5hjq39NceArgXg28WZtZpGc3+J16ljMiYnFhKvd8hITxSWQSQ5bvldxMDU6gG5mkxl1MTQLXckVSQ==}
 
-  vue-router@5.6.1:
-    resolution: {integrity: sha512-CgcxR/XBuqaDKwu0QnSEzosjPq7hbLXVhov5SD8CHmnh6NYjJRHuWFOfJhZvB6XCc7NGYl6sttHRxai+VUJ30g==}
+  vue-router@5.7.0:
+    resolution: {integrity: sha512-58FT+B+MIDJN3dKau4ACRms+gDJYm2P6/AZcRJelLdj3CCytMtqOCtUTWFuCMx6gkP4hM60719Z7WN3p0Bfcbw==}
     peerDependencies:
-      '@pinia/colada': ^1.4.9
+      '@pinia/colada': ^2.0.2
       '@vue/compiler-sfc': ^3.5.34 || ^3.6.0-0 || ^4.0.0
       pinia: ^3.0.4 || ^4.0.2
       vite: ^7.3.0 || ^8.0.0
@@ -6107,9 +6111,9 @@ snapshots:
       minipass: 7.1.3
       path-scurry: 3.0.0
 
-  glob@15.0.0:
+  glob@15.0.3:
     dependencies:
-      minimatch: 11.0.5
+      minimatch: 11.0.12
       path-scurry: 4.1.0
 
   global-directory@4.0.1:
@@ -6399,7 +6403,7 @@ snapshots:
 
   knitwork@1.3.0: {}
 
-  ky@2.2.0: {}
+  ky@2.3.0: {}
 
   launch-editor@2.14.2:
     dependencies:
@@ -6568,6 +6572,11 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.12
 
+  minimatch@11.0.12:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.0.12
+
   minimatch@11.0.5:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
@@ -6601,7 +6610,7 @@ snapshots:
 
   ms@2.1.3: {}
 
-  muggle-string@1.0.5: {}
+  muggle-string@1.0.6: {}
 
   my-bad@1.3.1(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0)):
     dependencies:
@@ -6857,7 +6866,7 @@ snapshots:
       vue: 3.5.47(typescript@5.9.2)
       vue-bundle-renderer: 2.5.0
       vue-component-type-helpers: 3.3.14
-      vue-router: 5.6.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2))
+      vue-router: 5.7.0(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2))
     optionalDependencies:
       '@parcel/watcher': 2.5.6
       '@types/node': 24.3.0
@@ -7053,7 +7062,7 @@ snapshots:
       p-limit: 4.0.0
     optional: true
 
-  p-map@7.1.1: {}
+  p-map@7.1.2: {}
 
   p-reduce@3.0.0: {}
 
@@ -7979,7 +7988,7 @@ snapshots:
 
   vue-devtools-stub@0.1.0: {}
 
-  vue-router@5.6.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2)):
+  vue-router@5.7.0(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.68.8)(vite@8.4.0(@types/node@24.3.0)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.0))(vue@3.5.47(typescript@5.9.2)):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.47(typescript@5.9.2))
       '@vue/devtools-api': 8.2.1
@@ -7989,7 +7998,7 @@ snapshots:
       local-pkg: 2.0.0
       magic-string: 1.4.5
       mlly: 1.8.2
-      muggle-string: 1.0.5
+      muggle-string: 1.0.6
       nostics: 1.4.0
       pathe: 2.0.3
       picomatch: 4.0.7
