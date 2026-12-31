@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@types/object.groupby": "^1.0.4",
-    "glob": "^15.0.8",
+    "glob": "^15.0.14",
     "ky": "^2.3.0",
     "object.groupby": "^1.0.3",
     "p-limit": "^7.3.3",
